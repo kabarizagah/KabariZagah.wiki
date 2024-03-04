@@ -10,20 +10,22 @@ INDUSTRY 4.0 ENABLING TECHNOLOGIES PROJECT
 **PROJECT TITLE**: Engine Room Maintenance System
 
 **DESCRIPTION**: 
--To design a system that regulates engine room temperatures based of the heat emission from machinery.
--Optimize Engine Operational parameters and performance for efficient fuel burning by measuring obscurity of the smoke and generating an alert 
--Vibration analysis of the engine for preventive maintenance
--Fire detection and suppression system using sprinklers/CO2 
+1. To design a system that regulates engine room temperatures based of the heat emission from machinery.
+2. Optimize Engine Operational parameters and performance for efficient fuel burning by measuring obscurity of the smoke and generating an alert 
+3. Vibration analysis of the engine for preventive maintenance
+4. Fire detection and suppression system using sprinklers/CO2 
       
 
 **REQUIRED SENSORS**:
-  -Light detection
-  -Temperature sensor 
-  -Flame detection 
-  -Flashing LEDS 
-  -RGB LEDS 
-  -Push button 
-  -Buzzer 
-  -Relay 
+1. Light detection
+2. Temperature sensor 
+3. Flame detection 
+
+**ACTUATORS**
+1. Flashing LEDS 
+2. RGB LEDS 
+3. Push button 
+4. Buzzer 
+5. Relay 
   
 
