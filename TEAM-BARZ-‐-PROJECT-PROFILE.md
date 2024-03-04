@@ -19,7 +19,8 @@ INDUSTRY 4.0 ENABLING TECHNOLOGIES PROJECT
 **REQUIRED SENSORS**:
 1. Light detection
 2. Temperature sensor 
-3. Flame detection 
+3. Flame detection
+4. Vibration detection
 
 **ACTUATORS**
 1. Flashing LEDS 
