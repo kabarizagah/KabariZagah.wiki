@@ -7,7 +7,7 @@ INDUSTRY 4.0 ENABLING TECHNOLOGIES PROJECT
 2. Zagah Kabari Kamene
 3. Viban Berinyuy Litika
 
-**PROJECT TITLE**: Engine Room Maintenance System
+**PROJECT TITLE**: Engine Room Safety and Maintenance System
 
 **DESCRIPTION**: 
 1. To design a system that regulates engine room temperatures based of the heat emission from machinery.
